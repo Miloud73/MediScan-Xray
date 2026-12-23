@@ -1,4 +1,4 @@
-# MediScan AI 🩻
+# MediScan AI 🩻 🩺
 
 **AI-assisted pneumonia detection from chest X-ray images**
 
