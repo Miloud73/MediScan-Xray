@@ -77,7 +77,7 @@ The administrator dashboard provides an overview of application activity. It inc
 
 The result interface displays the X-ray image, patient information, the alert returned by the auxiliary module, and recommendations. The alert is indicative and is not a confirmed diagnosis.
 
-![MediScan AI analysis result](docs/screenshots/analysis-result.png)
+![MediScan AI analysis result](docs/screenshots/resultat.png)
 
 ### Administrator dashboard
 
@@ -139,8 +139,6 @@ MediScan-AI/
 ├── models/                   # Model checkpoints, if permitted to distribute
 ├── docs/
 │   └── screenshots/
-│       ├── analysis-result.png
-│       └── admin-dashboard.webp
 ├── README.md
 └── .gitignore
 ```
