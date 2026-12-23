@@ -70,8 +70,6 @@ MediScan-AI/
 ├── models/                   # Model checkpoints (if permitted to distribute)
 ├── docs/
 │   └── screenshots/
-│       ├── analysis-result.png
-│       └── admin-dashboard.webp
 ├── README.md
 └── .gitignore
 ```
